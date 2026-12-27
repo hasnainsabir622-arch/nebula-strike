@@ -20,7 +20,7 @@ int main() {
         !enemyTex.loadFromFile("assets/images/enemy.png") ||
         !bulletTex.loadFromFile("assets/images/bullet.png") ||
         !bossTex.loadFromFile("assets/images/boss.png") ||
-        !font.openFromFile("assets/fonts.ttf")) return 1;
+        !font.openFromFile("fonts.ttf")) return 1;
 
     sf::Sprite background(bgTex);
     sf::Sprite player(playerTex);
