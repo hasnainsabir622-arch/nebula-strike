@@ -15,7 +15,7 @@ pacman -S mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-sfml
 ```
 
 ## Build
-Extract this ZIP. Open the UCRT64 terminal, `cd` into the extracted `space_shooter_deluxe` folder, then run:
+Extract this ZIP. Open the UCRT64 terminal, `cd` into the extracted `nebula-strike` folder, then run:
 
 ```bash
 g++ -std=c++17 src/main.cpp -o NebulaStrike.exe -lsfml-graphics -lsfml-window -lsfml-system -lsfml-audio
@@ -40,4 +40,4 @@ Keep the terminal open so Windows can locate the SFML runtime DLLs.
 - `src/main.cpp` — game source
 - `assets/images/` — ship, enemies, bullets, background and explosion atlas
 - `assets/audio/` — original generated sound effects and ambient loop
-- `assets/fonts.ttf` — bundled font
+- `fonts.ttf` — bundled font
