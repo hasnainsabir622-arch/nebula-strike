@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#050816">
+  <meta name="description" content="Nebula Strike — a fast-paced space shooter. Play free in your browser.">
+  <title>Nebula Strike — Browser Edition</title>
+  <link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./"><span class="brand-mark">✦</span> NEBULA <b>STRIKE</b></a>
+      <div class="top-meta"><span class="live-dot"></span> BROWSER EDITION <span class="version">v1.0</span></div>
+    </header>
+    <section class="game-card">
+      <div class="game-head">
+        <div><p class="eyebrow">DEEP SPACE // SECTOR 07</p><h1>Defend the <span>Galaxy.</span></h1></div>
+        <div class="stats">
+          <div><small>SCORE</small><strong id="score">000000</strong></div>
+          <div><small>BEST</small><strong id="best">000000</strong></div>
+          <div><small>SHIPS</small><strong id="lives">♥ ♥ ♥</strong></div>
+        </div>
+      </div>
+      <div class="stage-wrap">
+        <canvas id="game" width="960" height="600" aria-label="Nebula Strike space shooter game"></canvas>
+        <div class="overlay" id="overlay">
+          <div class="overlay-panel">
+            <div class="over-icon">✦</div>
+            <p class="eyebrow" id="overlay-kicker">PILOT, WE NEED YOU</p>
+            <h2 id="overlay-title">READY FOR<br><span>TAKEOFF?</span></h2>
+            <p id="overlay-copy">Survive the waves. Take down enemy ships. Protect the sector.</p>
+            <button id="start">LAUNCH MISSION <span>↗</span></button>
+            <small class="hint">PRESS ENTER OR CLICK TO START</small>
+          </div>
+        </div>
+        <div class="pause-chip" id="pause-chip">PAUSED</div>
+      </div>
+      <footer class="game-foot">
+        <div class="controls"><span><kbd>WASD</kbd> / <kbd>↑ ↓ ← →</kbd> MOVE</span><span><kbd>SPACE</kbd> FIRE</span><span><kbd>P</kbd> PAUSE</span></div>
+        <div class="sound-control"><button id="sound" aria-label="Toggle sound">♫ SOUND ON</button><span>BEST SCORE SAVED LOCALLY</span></div>
+      </footer>
+    </section>
+    <p class="mobile-note">Touch and drag to move · Hold to fire</p>
+    <div class="bottom-line"><span>© NEBULA STRIKE</span><span>ONE PILOT. ONE GALAXY. NO SECOND CHANCES.</span></div>
+  </main>
+  <script src="web/game.js"></script>
+</body>
+</html>
