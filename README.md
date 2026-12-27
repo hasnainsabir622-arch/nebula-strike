@@ -1,43 +1,30 @@
-# NEBULA STRIKE — C++ Space Shooter
+# NEBULA STRIKE
 
-A polished 2D arcade shooter built with C++ and SFML 3. It includes original generated sprite artwork, a space background, sound effects, score, lives, waves, and restart.
+A space shooter with two editions:
+- **Browser Edition:** HTML5 Canvas and JavaScript. No install required.
+- **C++ Edition:** original desktop game built with C++ and SFML 3.
 
-## Requirements
-- Windows 10/11 64-bit
-- MSYS2 UCRT64 terminal
-- GCC and SFML 3
+## Play online with GitHub Pages
 
-## Install dependencies
-Open **MSYS2 UCRT64** and run:
+1. Open this repository's **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select branch **main**, folder **/ (root)**, then Save.
+4. After publishing, play at: https://hasnainsabir622-arch.github.io/nebula-strike/
 
+Controls: WASD / arrow keys to move, Space to fire, P to pause. On touch screens, drag to move and fire. Best score is saved in your browser.
+
+## Run locally
+
+Open `index.html` in a modern browser. If your browser blocks local assets, run `python -m http.server 8000` from the repository folder and visit `http://localhost:8000`.
+
+## Build the C++ desktop edition (optional)
+
+Requirements: Windows 10/11, MSYS2 UCRT64, GCC and SFML 3. Install dependencies:
 ```bash
 pacman -S mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-sfml
 ```
-
-## Build
-Extract this ZIP. Open the UCRT64 terminal, `cd` into the extracted `nebula-strike` folder, then run:
-
+Compile from the repository root:
 ```bash
 g++ -std=c++17 src/main.cpp -o NebulaStrike.exe -lsfml-graphics -lsfml-window -lsfml-system -lsfml-audio
 ```
-
-## Run
-Run from the project folder in the same UCRT64 terminal:
-
-```bash
-./NebulaStrike.exe
-```
-
-Keep the terminal open so Windows can locate the SFML runtime DLLs.
-
-## Controls
-- WASD or Arrow keys: move
-- Space: shoot
-- Enter: restart after game over
-- Escape: quit
-
-## Files
-- `src/main.cpp` — game source
-- `assets/images/` — ship, enemies, bullets, background and explosion atlas
-- `assets/audio/` — original generated sound effects and ambient loop
-- `fonts.ttf` — bundled font
+Run with `./NebulaStrike.exe`. C++ source and original assets remain in the repository.
